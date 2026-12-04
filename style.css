@@ -1,0 +1,96 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #17191e;
+    font-family: Arial, sans-serif;
+}
+
+/* Calculator */
+body > div {
+    width: 320px;
+    padding: 22px;
+    background: #252830;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Display */
+#show {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 20px;
+    padding: 12px;
+    outline: none;
+    border-radius: 10px;
+    background: #17191e;
+    color: #ffffff;
+    font-size: 28px;
+    text-align: right;
+    border: white 2px solid;
+}
+
+/* Buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons span {
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background: #353943;
+    color: #f1f1f1;
+    font-size: 21px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s;
+}
+
+.buttons span:hover {
+    background: #454b57;
+    transform: translateY(-2px);
+}
+
+.buttons span:active {
+    transform: scale(0.94);
+    background: #505765;
+}
+
+/* Operators */
+.buttons span[value="+"],
+.buttons span[value="-"],
+.buttons span[value="*"],
+.buttons span[value="/"] {
+    color: #ffad42;
+    background: #30333a;
+}
+
+/* Clear */
+.buttons span[value="c"] {
+    color: #ff6464;
+}
+
+/* Equal */
+.buttons span[value="="] {
+    background: #f59e35;
+    color: #17191e;
+    font-weight: bold;
+}
+
+.buttons span[value="="]:hover {
+    background: #ffb653;
+}
