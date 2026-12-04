@@ -95,6 +95,10 @@ body > div {
     background: #ffb653;
 }
 
+.buttons span {
+    -webkit-tap-highlight-color: transparent;
+}
+
 #show::placeholder {
     font-size: 12px;
     color: #ffb653;
